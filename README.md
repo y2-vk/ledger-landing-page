@@ -53,3 +53,7 @@ docs/           screenshots taken with headless Chrome at 1440x900 and 390x844
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+Part of my portfolio: **[7ussein-hup.github.io](https://7ussein-hup.github.io)** · all projects and their code on [GitHub](https://github.com/7ussein-hup).
